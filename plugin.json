@@ -1,0 +1,6 @@
+{
+  "vendor": "pocketstore-io",
+  "name": "disclaimer-demo",
+  "type": "plugin",
+  "prio": 100
+}
